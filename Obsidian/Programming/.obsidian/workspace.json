@@ -4,39 +4,95 @@
     "type": "split",
     "children": [
       {
-        "id": "f15a5945361b342a",
+        "id": "ce9dbc5ab0a9a41c",
         "type": "tabs",
         "children": [
           {
-            "id": "8baea0ef96d1c80f",
+            "id": "b872bc00db9aa208",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Curso de Python Profesional - Código Facilito/Listas.md",
+                "file": "Curso de Python Profesional - Código Facilito/03-Tuplas.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Listas"
+              "title": "03-Tuplas"
             }
           },
           {
-            "id": "b1b096f79ff9108b",
+            "id": "6e5679cf5caba513",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Curso de Python Profesional - Código Facilito/Listas.md",
+                "file": "Curso de Python Profesional - Código Facilito/04-Strings.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Listas"
+              "title": "04-Strings"
+            }
+          },
+          {
+            "id": "1c954acd21be62a9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Curso de Python Profesional - Código Facilito/02-Listas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02-Listas"
+            }
+          },
+          {
+            "id": "4fde81e0c1a9e9c1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Curso de Python Profesional - Código Facilito/06- Ciclos y Condiciones.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "06- Ciclos y Condiciones"
+            }
+          },
+          {
+            "id": "f1377fb77d2b7589",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Curso de Python Profesional - Código Facilito/07-Funciones.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "07-Funciones"
+            }
+          },
+          {
+            "id": "52bed14d48506724",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Curso de Python Profesional - Código Facilito/03-Tuplas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "03-Tuplas"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -184,14 +240,22 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "b1b096f79ff9108b",
+  "active": "52bed14d48506724",
   "lastOpenFiles": [
-    "Curso de Python Profesional - Código Facilito/Tuplas.md",
-    "Curso de Python Profesional - Código Facilito/Listas.md",
-    "Curso de Python Profesional - Código Facilito/Diccionarios.md",
+    "Curso de Python Profesional - Código Facilito/02-Listas.md",
+    "Curso de Python Profesional - Código Facilito/03-Tuplas.md",
+    "Curso de Python Profesional - Código Facilito/08-Clases.md",
+    "Curso de Python Profesional - Código Facilito/07-Funciones.md",
+    "Curso de Python Profesional - Código Facilito/06- Ciclos y Condiciones.md",
+    "Curso de Python Profesional - Código Facilito/Diccionarios 1.md",
+    "Curso de Python Profesional - Código Facilito/04-Strings.md",
+    "eeksforgeeks.org/python/pyt.md",
+    "eeksforgeeks.org/python",
+    "eeksforgeeks.org",
+    "Git",
+    "Curso de Python Profesional - Código Facilito/05-Diccionarios.md",
     "Sin título.canvas",
     "Sin título.base",
-    "Sin nombre",
     "tupla.md",
     "cree un enlace.md",
     "Bienvenido.md",
